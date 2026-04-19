@@ -1,0 +1,31 @@
+[gen 00] score=31.2411  E=3.080357e+01  F_land=21.8741  H_jump=0.3406  motor=AK60-39 V3.0 KV80  x=0.08  L1=0.20  L2=0.30  tau=22.35  omega_lim=32.12
+[gen 01] score=31.2411  E=3.080357e+01  F_land=21.8741  H_jump=0.3406  motor=AK60-39 V3.0 KV80  x=0.08  L1=0.20  L2=0.30  tau=22.35  omega_lim=32.12
+[gen 02] score=31.2411  E=3.080357e+01  F_land=21.8741  H_jump=0.3406  motor=AK60-39 V3.0 KV80  x=0.08  L1=0.20  L2=0.30  tau=22.35  omega_lim=32.12
+[gen 03] score=27.7111  E=2.723337e+01  F_land=23.8866  H_jump=0.4530  motor=AK60-39 V3.0 KV80  x=0.13  L1=0.25  L2=0.30  tau=22.35  omega_lim=37.80
+[gen 04] score=27.7111  E=2.723337e+01  F_land=23.8866  H_jump=0.4530  motor=AK60-39 V3.0 KV80  x=0.13  L1=0.25  L2=0.30  tau=22.35  omega_lim=37.80
+[gen 05] score=27.7111  E=2.723337e+01  F_land=23.8866  H_jump=0.4530  motor=AK60-39 V3.0 KV80  x=0.13  L1=0.25  L2=0.30  tau=22.35  omega_lim=37.80
+[gen 06] score=27.7111  E=2.723337e+01  F_land=23.8866  H_jump=0.4530  motor=AK60-39 V3.0 KV80  x=0.13  L1=0.25  L2=0.30  tau=22.35  omega_lim=37.80
+[gen 07] score=27.7111  E=2.723337e+01  F_land=23.8866  H_jump=0.4530  motor=AK60-39 V3.0 KV80  x=0.13  L1=0.25  L2=0.30  tau=22.35  omega_lim=37.80
+[gen 08] score=27.3390  E=2.692319e+01  F_land=20.7890  H_jump=0.4028  motor=AK10-9 V3.0 KV60  x=0.08  L1=0.25  L2=0.35  tau=22.35  omega_lim=40.27
+[gen 09] score=23.9181  E=2.346410e+01  F_land=22.6977  H_jump=0.4330  motor=AK60-39 V3.0 KV80  x=0.08  L1=0.25  L2=0.35  tau=19.66  omega_lim=32.12
+[gen 10] score=20.8163  E=2.039317e+01  F_land=21.1587  H_jump=0.3927  motor=AK60-39 V3.0 KV80  x=0.08  L1=0.25  L2=0.35  tau=16.64  omega_lim=32.12
+[gen 11] score=16.6863  E=1.630121e+01  F_land=19.2551  H_jump=0.3394  motor=AK60-39 V3.0 KV80  x=0.08  L1=0.25  L2=0.35  tau=13.42  omega_lim=34.48
+[gen 12] score=16.6863  E=1.630121e+01  F_land=19.2551  H_jump=0.3394  motor=AK60-39 V3.0 KV80  x=0.08  L1=0.25  L2=0.35  tau=13.42  omega_lim=34.48
+[gen 13] score=16.6863  E=1.630121e+01  F_land=19.2551  H_jump=0.3394  motor=AK60-39 V3.0 KV80  x=0.08  L1=0.25  L2=0.35  tau=13.42  omega_lim=34.48
+[gen 14] score=16.6863  E=1.630121e+01  F_land=19.2551  H_jump=0.3394  motor=AK60-39 V3.0 KV80  x=0.08  L1=0.25  L2=0.35  tau=13.42  omega_lim=34.48
+[gen 15] score=16.6863  E=1.630121e+01  F_land=19.2551  H_jump=0.3394  motor=AK60-39 V3.0 KV80  x=0.08  L1=0.25  L2=0.35  tau=13.42  omega_lim=34.48
+[gen 16] score=16.6703  E=1.628543e+01  F_land=19.2440  H_jump=0.3396  motor=AK10-9 V2.0 KV60  x=0.08  L1=0.25  L2=0.35  tau=13.42  omega_lim=34.48
+[gen 17] score=16.6703  E=1.628543e+01  F_land=19.2440  H_jump=0.3396  motor=AK10-9 V2.0 KV60  x=0.08  L1=0.25  L2=0.35  tau=13.42  omega_lim=34.48
+[gen 18] score=16.6703  E=1.628543e+01  F_land=19.2440  H_jump=0.3396  motor=AK10-9 V2.0 KV60  x=0.08  L1=0.25  L2=0.35  tau=13.42  omega_lim=34.48
+[gen 19] score=16.6703  E=1.628543e+01  F_land=19.2440  H_jump=0.3396  motor=AK10-9 V2.0 KV60  x=0.08  L1=0.25  L2=0.35  tau=13.42  omega_lim=34.48
+
+=== BEST RESULT ===
+motor:         AK10-9 V2.0 KV60
+rated torque:  18.00 Nm
+x:             0.08 m
+L1:            0.25 m
+L2:            0.35 m
+jump height:   0.340 m
+energy:        1.629e+01
+landing force: 19.244
+score:         16.670
